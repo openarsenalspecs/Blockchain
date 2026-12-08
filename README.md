@@ -43,46 +43,53 @@ All specifications are released under the GNU Affero General Public License v3.0
 
 # Blockchain Specs:
 
-- [**Chainly Module Specification**](https://github.com/openarsenalspecs/Blockchain/blob/39fa0c10225664d1420e1aab164d2350c0d2f3a9/Chainly.md)    
-  [https://roxanneardary.com/chainly/](https://roxanneardary.com/chainly/)  
-  An open-source AI-powered data flow intelligence system that traces and visualizes how user data moves across services after login events.   
+[**BlockHearth**](https://roxanneardary.com/blockhearth/)  
+[Current BlockHearth specification](https://roxanneardary.com/blockhearth-specification/)  
+An open-source blockchain-powered property title custody and transparency platform that maintains tamper-evident ownership histories, deed transfers, mortgages, liens, easements, and other title events. Features include cryptographic document verification, property mapping, title research, fraud detection, smart contract-assisted transfers, and government land registry integration, with privacy protections for sensitive records.
 
-- [**CommonVote System Module Specification**](https://github.com/openarsenalspecs/Blockchain/blob/f835bedc38f4c2e65017a9af522ea93cdf008866/CommonVote%20System.md)    
-  [https://roxanneardary.com/commonvote-system/](https://roxanneardary.com/commonvote-system/)  
-  A distributed system for trusted voting that uses encryption, tokenization, and blockchain-based verification.  
-  It supports secure and jurisdiction-adaptable elections.  
+[**Chainly**](https://roxanneardary.com/chainly/)  
+[Current Chainly specification](https://roxanneardary.com/chainly-specification/)  
+An open-source AI-powered data flow intelligence system that observes login-triggered network activity and reconstructs how user data travels between first-party services, third-party vendors, hidden intermediaries, and data brokers. Features include real-time session tracing, organizational ownership resolution, invisible recipient detection, privacy policy comparison, cross-user pattern analysis, login impact scoring, and forensic data flow replay.
 
-- [**FarmLedger Module Specification**](https://github.com/openarsenalspecs/Blockchain/blob/aac6b0f6e362cb631a934431a8f338b450c42478/FarmLedger.md)   
-  [https://roxanneardary.com/farmledger/](https://roxanneardary.com/farmledger/)  
-  An open-source platform for AI-powered inventory management, pre-orders, and secure direct-to-consumer commerce.
+[**ChainPilot**](https://roxanneardary.com/chainpilot/)  
+[Current ChainPilot specification](https://roxanneardary.com/chainpilot-specification/)  
+An open-source AI-powered Solana development platform that translates natural-language requirements into protocol architectures and smart contract code. Features include automated security analysis, vulnerability detection, adversarial testing, blockchain simulation, test generation, documentation, and controlled upgrade lifecycle management with governance approvals, reproducible builds, and on-chain monitoring.
 
-- [**LightQuest Specification**](https://github.com/openarsenalspecs/Blockchain/blob/c56ab143e08b15c7b4ab2fd211d785b809cf5599/LightQuest.md)  
-[https://roxanneardary.com/lightquest/](https://roxanneardary.com/lightquest/)  
-LightQuest is a real-world adventure game where players venture beneath the surface, confront Shadow figures, uncover powerful loot, and complete cooperative quests. Persistent worlds, unique digital assets, federated communities, and a player-driven economy create an evolving adventure where exploration and discovery have lasting consequences.  
+[**CommonVote System**](https://roxanneardary.com/commonvote-system/)  
+[Current CommonVote System specification](https://roxanneardary.com/commonvote-system-specification/)  
+An open-source distributed voting infrastructure that separates identity verification, voting authorization, legal compliance, and vote recording into independently configurable layers. Uses end-to-end encryption, cryptographic signatures, one-time voting tokens, and immutable blockchain records to support voter privacy, duplicate-vote prevention, jurisdiction-specific election requirements, and independent verification of election results.
 
-- [**LoanRenew Module Specification**](https://github.com/openarsenalspecs/Blockchain/blob/59279f0d68431e0db11d92dc2a27c5f81484aa4f/LoanRenew.md)  
-[https://roxanneardary.com/loanrenew/](https://roxanneardary.com/loanrenew/)  
-LoanRenew is an open source specification for deterministic refinancing with renewable capital, combining transparent lending, automated reinvestment, investor participation, mortgage and title services, and public-record verification. Its modular architecture provides deterministic profit allocation, tax reserve reconciliation, investor dividend elections, capital accounting, and comprehensive financial transparency.
+[**FarmLedger**](https://roxanneardary.com/farmledger/)  
+[Current FarmLedger specification](https://roxanneardary.com/farmledger-specification/)  
+An open-source AI-powered direct-to-consumer commerce platform for agricultural producers and production-based businesses. Combines intelligent demand forecasting, real-time inventory management, financial ledgers, and smart contract-based pre-orders with conditional escrow payments, public product listings, future inventory reservations, and order fulfillment tracking.
 
-- [**LuminaMine Module Specification**](https://github.com/openarsenalspecs/Blockchain/blob/c9b554ec0a6f60310acf7870409f0efea2d17fa0/LuminaMine.md)    
-  [https://roxanneardary.com/luminamine/](https://roxanneardary.com/luminamine/)  
-  An open-source, AI-assisted multi-coin cryptocurrency miner designed for efficiency, transparency, and community-driven innovation.  
+[**LightQuest**](https://roxanneardary.com/lightquest/)  
+[Current LightQuest specification](https://roxanneardary.com/lightquest-specification/)  
+An open-world, real-world adventure game where players explore physical locations, battle Shadow creatures, discover underground dungeons, and restore regions to the Light. Features cooperative parties, character progression, randomized loot, crafting, persistent blockchain-verified item ownership, federated player identities, and a real-world marketplace supporting the secure trading of eligible in-game discoveries.
 
-- [**Magistrate Title Services Module Specification**](https://github.com/openarsenalspecs/Blockchain/blob/d9238bb68121b73472933c426ce9528d9267da15/Magistrate%20Title%20Services.md)    
-  [https://roxanneardary.com/magistrate-title-services/](https://roxanneardary.com/magistrate-title-services/)  
-  An open-source blockchain and AI-powered platform that modernizes real estate title, escrow, and verification systems.    
+[**LoanRenew**](https://roxanneardary.com/loanrenew/)  
+[Current LoanRenew specification](https://roxanneardary.com/loanrenew-specification/)  
+An open-source specification for a personally owned refinancing business built around deterministic interest and renewable lending capital. Integrates mortgage refinancing, capital management, investor participation, proportional profit allocation, tax reserves, dividend elections, and automatic reinvestment. Provides auditable financial ledgers and public-record verification through Magistrate Title Services to support transparent lending operations and independently reconcilable investor accounting.
 
-- [**OriginScope Module Specification**](https://github.com/openarsenalspecs/Blockchain/blob/517df240a825ed8125f61d3e34db48bb7cf31bcf/OriginScope.md)    
-  [https://roxanneardary.com/originscope/](https://roxanneardary.com/originscope/)  
-  An open-source crypto intelligence platform that maps cryptocurrency origins, founders, white papers, social influence, and risk history.    
+[**LuminaMine**](https://roxanneardary.com/luminamine/)  
+[Current LuminaMine specification](https://roxanneardary.com/luminamine-specification/)  
+An open-source, modular cryptocurrency mining platform supporting multiple coins and mining algorithms through an extensible plugin architecture. Features AI-assisted profitability optimization, automatic workload and hardware resource balancing, mining pool integrations, encrypted communications, optional anonymity, local wallet support, secure updates, and real-time monitoring of hashrates, temperatures, power consumption, efficiency, and profitability.
 
-- [**QuantumLock Module Specification**](https://github.com/openarsenalspecs/Blockchain/blob/ca13719205970e7c83eb1977030581d2f4f20eb9/QuantumLock.md)    
-  [https://roxanneardary.com/quantumlock/](https://roxanneardary.com/quantumlock/)  
-  A quantum-resistant Bitcoin protocol securing digital assets against future quantum computing threats.    
+[**Magistrate Title Services**](https://roxanneardary.com/magistrate-title-services/)  
+[Current Magistrate Title Services specification](https://roxanneardary.com/magistrate-title-services-specification/)  
+An open-source blockchain and AI-powered real estate transaction platform that modernizes title searches, escrow, identity verification, and property ownership transfers. Combines permissioned blockchain legal records with public blockchain verification, AI-assisted title research, multi-layer identity authentication, document fraud detection, smart contract-based escrow, encrypted document management, electronic signatures, and tokenized deed management.
 
-- [**QuantumPay Module Specification**](https://github.com/openarsenalspecs/Blockchain/blob/33f56dfe4b24c8806bdc4e65dada18781c735d0c/QuantumPay.md)    
-  [https://roxanneardary.com/quantumpay/](https://roxanneardary.com/quantumpay/)  
-  An open-source, next-generation payment network enabling fast, secure, and transparent global transactions.
+[**OriginScope**](https://roxanneardary.com/originscope/)  
+[Current OriginScope specification](https://roxanneardary.com/originscope-specification/)  
+An open-source cryptocurrency intelligence platform that tracks digital assets from launch through their development history, connecting coins with their founders, developers, technical documentation, funding, token sales, and associated projects. Features founder reputation tracking, failed-project history, white paper indexing, social media influencer monitoring, market narrative analysis, and interactive relationship graphs to expose risk patterns and improve transparency across the cryptocurrency ecosystem.
+
+[**QuantumLock**](https://roxanneardary.com/quantumlock/)  
+[Current QuantumLock specification](https://roxanneardary.com/quantumlock-specification/)  
+An open-source quantum-resistant security protocol designed to protect Bitcoin and digital assets against future quantum computing threats. Integrates post-quantum lattice-based and hash-based signatures, hybrid cryptographic migration, adaptable key management, privacy enhancements, confidential transactions, multi-signature custody, air-gapped signing, and quantum-resistant recovery mechanisms, with support for Layer-2 integrations and future cryptographic upgrades.
+
+[**QuantumPay**](https://roxanneardary.com/quantumpay/)  
+[Current QuantumPay specification](https://roxanneardary.com/quantumpay-specification/)  
+An open-source, decentralized payment network designed for real-time global transactions without dependence on traditional centralized financial intermediaries. Supports peer-to-peer payments, merchant transactions, subscriptions, cross-border settlements, and multi-currency fiat and digital asset transfers through a real-time double-entry ledger. Features end-to-end encryption, optional KYC and fraud prevention modules, programmable payments, smart contract escrow, cross-chain interoperability, microtransactions, zero-knowledge privacy enhancements, and DAO-based governance.
 
 ---
 
